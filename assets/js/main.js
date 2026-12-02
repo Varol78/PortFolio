@@ -15,6 +15,7 @@
   function toggleScrolled() {
     const selectBody = document.querySelector('body');
     const selectHeader = document.querySelector('#header');
+    if (!selectHeader) return;
     if (!selectHeader.classList.contains('scroll-up-sticky') && !selectHeader.classList.contains('sticky-top') && !selectHeader.classList.contains('fixed-top')) return;
     window.scrollY > 100 ? selectBody.classList.add('scrolled') : selectBody.classList.remove('scrolled');
   }
@@ -239,5 +240,66 @@
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     });
   }
+
+  /**
+   * Theme preference
+   */
+  const themeToggle = document.querySelector('.theme-toggle');
+  const storedTheme = localStorage.getItem('portfolio-theme');
+  const preferredTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  const currentTheme = storedTheme || preferredTheme;
+
+  document.documentElement.dataset.theme = currentTheme;
+
+  function updateThemeButton(theme) {
+    if (!themeToggle) return;
+    const icon = themeToggle.querySelector('i');
+    if (icon) icon.className = theme === 'light' ? 'bi bi-sun' : 'bi bi-moon-stars';
+    themeToggle.setAttribute('aria-label', theme === 'light' ? 'Passer au thème sombre' : 'Passer au thème clair');
+  }
+
+  updateThemeButton(currentTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const nextTheme = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = nextTheme;
+      localStorage.setItem('portfolio-theme', nextTheme);
+      updateThemeButton(nextTheme);
+    });
+  }
+
+  /**
+   * Copy contact values
+   */
+  document.querySelectorAll('[data-copy]').forEach((button) => {
+    button.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(button.dataset.copy);
+        button.classList.add('is-copied');
+        button.innerHTML = '<i class="bi bi-check2"></i>';
+        window.setTimeout(() => {
+          button.classList.remove('is-copied');
+          button.innerHTML = '<i class="bi bi-copy"></i>';
+        }, 1600);
+      } catch (error) {
+        window.location.href = 'mailto:' + button.dataset.copy;
+      }
+    });
+  });
+
+  /**
+   * Improve portfolio filter keyboard support
+   */
+  document.querySelectorAll('.isotope-filters li').forEach((filter) => {
+    filter.setAttribute('role', 'button');
+    filter.setAttribute('tabindex', '0');
+    filter.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        filter.click();
+      }
+    });
+  });
 
 })();

@@ -49,6 +49,7 @@
       <div class="header-social-links">
         <a href="https://github.com/Varol78" class="github" aria-label="GitHub de Varol Makanda"><i class="bi bi-github"></i></a>
         <a href="https://www.linkedin.com/in/varol-makanda-561a72224/" class="linkedin" aria-label="LinkedIn de Varol Makanda"><i class="bi bi-linkedin"></i></a>
+        <button type="button" class="theme-toggle" aria-label="Changer le thème" title="Changer le thème"><i class="bi bi-moon-stars"></i></button>
       </div>
 
     </div>
@@ -86,7 +87,7 @@
                 </div>
                 <div class="content">
                   <h4>Téléphone</h4>
-                  <p>+33 7 58 85 19 55</p>
+                  <p class="copy-value"><a href="tel:+33758851955">+33 7 58 85 19 55</a><button type="button" class="copy-button" data-copy="+33 7 58 85 19 55" aria-label="Copier le numéro"><i class="bi bi-copy"></i></button></p>
                 </div>
               </div>
 
@@ -96,7 +97,7 @@
                 </div>
                 <div class="content">
                   <h4>Email</h4>
-                  <p>makandavarol@gmail.com</p>
+                  <p class="copy-value"><a href="mailto:makandavarol@gmail.com">makandavarol@gmail.com</a><button type="button" class="copy-button" data-copy="makandavarol@gmail.com" aria-label="Copier l'adresse email"><i class="bi bi-copy"></i></button></p>
                 </div>
               </div>
 
@@ -121,19 +122,19 @@
                 <div class="row gy-4">
 
                   <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Votre Nom" required="">
+                    <input type="text" name="name" class="form-control" placeholder="Votre Nom" aria-label="Votre nom" autocomplete="name" required="">
                   </div>
 
                   <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Votre Email" required="">
+                    <input type="email" class="form-control" name="email" placeholder="Votre Email" aria-label="Votre adresse email" autocomplete="email" required="">
                   </div>
 
                   <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Objet" required="">
+                    <input type="text" class="form-control" name="subject" placeholder="Objet" aria-label="Objet du message" required="">
                   </div>
 
                   <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                    <textarea class="form-control" name="message" rows="6" placeholder="Message" aria-label="Votre message" required=""></textarea>
                   </div>
 
                   <div class="col-12 text-center">

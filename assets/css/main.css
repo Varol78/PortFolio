@@ -3341,3 +3341,89 @@ section,
     transform: none;
   }
 }
+
+/* Theme switcher */
+html[data-theme="light"] {
+  --background-color: #f4f7f8;
+  --default-color: #27363d;
+  --heading-color: #102026;
+  --surface-color: #ffffff;
+  --contrast-color: #ffffff;
+  --nav-color: #102026;
+  --nav-mobile-background-color: #ffffff;
+  --nav-dropdown-background-color: #edf3f5;
+  --nav-dropdown-color: #27363d;
+}
+
+html[data-theme="light"] .light-background {
+  --background-color: rgba(255, 255, 255, 0.94);
+  --surface-color: #ffffff;
+}
+
+.header-social-links {
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.theme-toggle {
+  width: 36px;
+  height: 36px;
+  margin-left: 4px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 82%);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--nav-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+.copy-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.copy-button {
+  width: 30px;
+  height: 30px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 82%);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--default-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.copy-button:hover,
+.copy-button.is-copied {
+  border-color: var(--accent-color);
+  background: var(--accent-color);
+  color: var(--contrast-color);
+}
+
+@media (max-width: 575.98px) {
+  .header-social-links .github,
+  .header-social-links .linkedin {
+    display: none;
+  }
+
+  .header-social-links {
+    order: 2;
+  }
+
+  .header .navmenu {
+    order: 3;
+  }
+}
