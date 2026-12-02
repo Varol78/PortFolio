@@ -7,6 +7,7 @@
   <title>Contact - Varol Makanda</title>
   <meta name="description" content="Page de contact de Varol Makanda - Étudiant en BTS SIO">
   <meta name="keywords" content="Varol Makanda, Contact, BTS SIO, Informatique">
+  <meta name="theme-color" content="#0b0f14">
 
   <link href="assets/img/favicon.png" rel="icon">
   <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
@@ -25,6 +26,7 @@
 </head>
 
 <body class="contact-page">
+  <a class="skip-link" href="#main-content">Aller au contenu</a>
 
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
@@ -52,7 +54,7 @@
     </div>
   </header>
 
-  <main class="main">
+  <main id="main-content" class="main">
 
     <section id="contact" class="contact section">
 
@@ -115,7 +117,7 @@
               <h3>Envoyez-moi un message</h3>
               <p>Utilisez le formulaire ci-dessous pour me contacter directement.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <form id="contact-form" action="mailto:makandavarol@gmail.com" method="post" enctype="text/plain" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
                 <div class="row gy-4">
 
                   <div class="col-md-6">
