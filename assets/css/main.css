@@ -2853,3 +2853,383 @@ section,
 .starter-section {
   /* Add your styles here */
 }
+
+/*--------------------------------------------------------------
+# Portfolio Home Improvements
+--------------------------------------------------------------*/
+.hero {
+  min-height: min(900px, calc(100vh - 76px));
+  background:
+    radial-gradient(ellipse at 82% 48%, color-mix(in srgb, var(--accent-color), transparent 91%), transparent 48%),
+    var(--background-color);
+}
+
+.hero .hero-content {
+  max-width: 650px;
+}
+
+.hero .hero-content h1 {
+  font-size: clamp(2.6rem, 5vw, 4.25rem);
+  letter-spacing: -0.045em;
+}
+
+.hero .hero-content h1 .highlight::after {
+  height: 5px;
+  bottom: -3px;
+}
+
+.hero .hero-content p {
+  max-width: 580px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  font-family: var(--nav-font);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.hero-eyebrow::before {
+  width: 22px;
+  height: 2px;
+  background: var(--accent-color);
+  content: "";
+}
+
+.hero .hero-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+}
+
+.hero .hero-actions .btn.btn-outline {
+  color: var(--default-color);
+  border-color: color-mix(in srgb, var(--default-color), transparent 72%);
+}
+
+.hero .hero-actions .btn.btn-outline:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+}
+
+.identity-card {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 470px);
+  min-height: 470px;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 42px);
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 86%);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at 84% 30%, color-mix(in srgb, var(--accent-color), transparent 88%), transparent 36%),
+    linear-gradient(145deg, color-mix(in srgb, var(--surface-color), white 4%), var(--surface-color));
+  box-shadow: 0 30px 80px color-mix(in srgb, #000, transparent 62%);
+  text-align: left;
+}
+
+.identity-card::after {
+  position: absolute;
+  z-index: -1;
+  right: -78px;
+  bottom: -112px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 82%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 28px color-mix(in srgb, var(--accent-color), transparent 96%), 0 0 0 56px color-mix(in srgb, var(--accent-color), transparent 97%);
+  content: "";
+}
+
+.identity-card-top,
+.identity-status {
+  display: flex;
+  align-items: center;
+}
+
+.identity-card-top {
+  justify-content: space-between;
+  gap: 12px;
+  color: color-mix(in srgb, var(--default-color), transparent 36%);
+  font-family: var(--nav-font);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.identity-card-top > span:first-child,
+.identity-status {
+  gap: 8px;
+}
+
+.identity-card-top > span:first-child {
+  display: inline-flex;
+  align-items: center;
+}
+
+.identity-status {
+  color: color-mix(in srgb, var(--default-color), transparent 18%);
+  font-size: 0.66rem;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.identity-status > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #64d99b;
+  box-shadow: 0 0 12px color-mix(in srgb, #64d99b, transparent 30%);
+}
+
+.identity-monogram {
+  display: flex;
+  align-items: baseline;
+  margin: 42px 0 26px -5px;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  font-size: clamp(6rem, 13vw, 8.5rem);
+  font-weight: 800;
+  letter-spacing: -0.1em;
+  line-height: 0.85;
+}
+
+.identity-monogram span {
+  color: var(--accent-color);
+}
+
+.identity-card-name > span {
+  color: color-mix(in srgb, var(--default-color), transparent 35%);
+  font-size: 0.86rem;
+}
+
+.identity-card-name h2,
+.identity-card-name h3 {
+  margin: 5px 0 0;
+  color: var(--heading-color);
+  font-size: clamp(1.55rem, 3vw, 1.9rem);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+
+.identity-card-divider {
+  height: 1px;
+  margin: 24px 0 20px;
+  background: color-mix(in srgb, var(--default-color), transparent 88%);
+}
+
+.identity-card-details {
+  display: grid;
+  gap: 12px;
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  font-size: 0.82rem;
+}
+
+.identity-card-details span {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.identity-card-details i {
+  color: var(--accent-color);
+  font-size: 1rem;
+}
+
+.identity-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.identity-tags span {
+  padding: 6px 11px;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 76%);
+  border-radius: 30px;
+  background: color-mix(in srgb, var(--accent-color), transparent 93%);
+  color: color-mix(in srgb, var(--default-color), transparent 10%);
+  font-size: 0.72rem;
+}
+
+.about .identity-card-about {
+  width: min(100%, 440px);
+  min-height: 440px;
+  text-align: left;
+}
+
+.about .identity-card-about .identity-monogram {
+  margin-top: 34px;
+}
+
+.home-highlights {
+  padding-top: 30px;
+}
+
+.highlights-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.highlights-heading .hero-eyebrow {
+  margin-bottom: 10px;
+}
+
+.highlights-heading h2 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.highlights-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding-bottom: 5px;
+  color: var(--accent-color);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.highlights-link:hover {
+  color: var(--heading-color);
+}
+
+.highlight-card {
+  position: relative;
+  height: 100%;
+  min-height: 220px;
+  padding: 28px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--surface-color), transparent 15%);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 55%);
+}
+
+.highlight-card > i {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  color: var(--accent-color);
+  font-size: 1.2rem;
+}
+
+.highlight-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+  font-weight: 600;
+}
+
+.highlight-card p {
+  max-width: 300px;
+  margin: 0;
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.highlight-number {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  color: color-mix(in srgb, var(--default-color), transparent 72%);
+  font-family: var(--heading-font);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .hero .hero-content {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+  }
+
+  .hero .hero-content p {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .hero .hero-actions,
+  .hero .social-links {
+    justify-content: center;
+  }
+
+  .identity-card {
+    min-height: 430px;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero .hero-actions {
+    align-items: stretch;
+  }
+
+  .identity-card,
+  .about .identity-card-about {
+    min-height: 400px;
+    padding: 24px;
+    border-radius: 18px;
+  }
+
+  .identity-card-top {
+    align-items: flex-start;
+  }
+
+  .identity-status {
+    white-space: normal;
+    text-align: right;
+  }
+
+  .identity-monogram {
+    margin-top: 36px;
+    font-size: 6rem;
+  }
+
+  .highlights-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .highlight-card {
+    min-height: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .highlight-card {
+    transition: none;
+  }
+
+  .highlight-card:hover {
+    transform: none;
+  }
+}
