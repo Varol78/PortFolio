@@ -1,13 +1,14 @@
-# Portfolio de Varol Makanda
+# Portfolio professionnel de Varol Makanda
 
-Portfolio statique présentant mon parcours, mes compétences et mes projets dans le cadre de mon BTS SIO.
+Site statique présentant mon parcours, mes compétences et mes recherches de stages dans le cadre du BTS SIO.
 
 ## Pages
 
 - Accueil
 - À propos
 - Parcours
-- Portfolio
+- Stages
+- Veille technologique
 - Contact
 
 Le site est disponible sur GitHub Pages : https://varol78.github.io/
